@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NanoBariyer | Sebze-Meyve Atıklarından Doğal Selülozik Gıda Ambalajı</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="foodBackdrop" class="food-backdrop" aria-hidden="true"></div>
+
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="#anasayfa" class="brand">
+                <div class="brand-icon">🌿</div>
+                <div class="brand-text">
+                    <strong>NanoBariyer</strong>
+                    <span>TÜBİTAK Yeşil Dönüşüm & Biyoekonomi</span>
+                </div>
+            </a>
+
+            <ul id="navLinks" class="nav-links">
+                <li><a href="#problem" class="active">Problem & Çözüm</a></li>
+                <li><a href="#surec">Süreç & Görseller</a></li>
+                <li><a href="#video">Proje Videosu</a></li>
+                <li><a href="#veriler">Bilimsel Veriler</a></li>
+                <li><a href="#laboratuvar">Simülasyon & Oyun</a></li>
+                <li><a href="#rapor">TÜBİTAK Raporu</a></li>
+            </ul>
+
+            <div class="muzo-menu-widget" aria-label="Muzo Maskot Sohbet Kutusu">
+                <div class="muzo-avatar-wrap">
+                    <img src="assets/maskot_muzum.png" alt="Muzo Maskot" class="muzo-img">
+                    <span id="muzoSpeechBubble" class="muzo-greeting">Selamün aleyküm, benim adım Muzo.</span>
+                </div>
+                <div class="muzo-chat-panel">
+                    <div id="muzoReplyBubble" class="muzo-reply-bubble">Selamını bekliyorum...</div>
+                    <form id="muzoChatForm" class="muzo-chat-form">
+                        <input id="muzoChatInput" type="text" class="muzo-chat-input" placeholder="Buraya yaz..." autocomplete="off">
+                        <button type="submit" class="muzo-chat-btn">Gönder</button>
+                    </form>
+                </div>
+            </div>
+
+            <div id="haciMarulBox" class="haci-marul-box" aria-live="polite">
+                <img src="assets/marul_maskot.png" alt="Hacı Marul" class="haci-marul-img">
+                <span class="haci-marul-text">Merhaba ben Hacı Marul<br><span class="haci-marul-sub">Haydi oyun oynayalım</span></span>
+            </div>
+
+            <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Menüyü Aç/Kapat">☰</button>
+        </div>
+    </header>
+
+    <section id="anasayfa" class="hero">
+        <div class="container hero-grid">
+            <div>
+                <span class="badge">🍌 Döngüsel Biyoekonomi & Gıda Koruma</span>
+                <h1>
+                    Sebze-Meyve Atıklarından <span>Doğal Selülozik</span> Gıda Ambalajı
+                </h1>
+                <p class="hero-desc">
+                    Tarımsal ve evsel organik atıklardan yeşil ekstraksiyonla elde edilen <strong>Nanoselüloz (CNF & CNC)</strong> filmleri; sitrik asit, kalsiyum köprüleri ve doğal timol/soğan kabuğu özleriyle güçlendirilerek gıdalar için üstün nem ve oksijen bariyeri sunar.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#laboratuvar" class="btn btn-primary">🧪 Simülasyonu ve Oyunu İncele</a>
+                    <a href="#video" class="btn btn-secondary">🎬 Proje Videosunu İzle</a>
+                    <a href="assets/rapor.docx" download class="btn btn-secondary">📄 Raporu İndir (.docx)</a>
+                </div>
+
+                <div class="hero-metrics">
+                    <div class="metric-box">
+                        <strong>0,10 cc/m²</strong>
+                        <span>Ultra Düşük Oksijen Geçirgenliği (OTR)</span>
+                    </div>
+                    <div class="metric-box">
+                        <strong>9 → 15 Gün</strong>
+                        <span>Soğuk Zincirde Uzayan Raf Ömrü</span>
+                    </div>
+                    <div class="metric-box">
+                        <strong>10-15 Gün</strong>
+                        <span>Toprakta %63-%85 Biyobozunma</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-image-frame">
+                    <img src="assets/gorsel_laboratuvar.png" alt="Tarımsal ve evsel atıklardan yeşil ekstraksiyon ile şeffaf nanoselüloz biyofilm üretimi" data-lightbox>
+                </div>
+                <div class="floating-tag">
+                    <div>
+                        <strong style="color:#047857; display:block;">Çift Çapraz Bağlı CNF + Timol</strong>
+                        <span style="color:#334155; font-size:0.78rem;">LDPE plastiğe kıyasla 20.000 kata kadar daha iyi oksijen bariyeri</span>
+                    </div>
+                    <span class="badge">EN 13432</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="problem" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">Proje Gerekçesi & Problem Tanımı</span>
+                <h2>İki Küresel Krize Tek Döngüsel Çözüm</h2>
+                <p>
+                    Tek kullanımlık sentetik streç filmlerin doğada yüzyıllarca bozunmaması ve sebze-meyve atıklarının çöp sahalarına gitmesi, biyobozunur bariyer filmlerin geliştirilmesini zorunlu kılmaktadır.
+                </p>
+            </div>
+
+            <div class="grid-3">
+                <div class="glass-card">
+                    <div class="card-icon rose">🏭</div>
+                    <h3>Petrokimyasal Plastik Kirliliği</h3>
+                    <p>
+                        Küresel plastik üretimi yıllık <strong>1,8 milyar metrik ton CO₂e</strong> emisyona yol açarken, plastiklerin yalnızca <strong>%9'u</strong> geri dönüştürülebilmektedir.
+                    </p>
+                </div>
+
+                <div class="glass-card">
+                    <div class="card-icon amber">🍌</div>
+                    <h3>1,3 Milyar Ton Gıda ve Tarım Atığı</h3>
+                    <p>
+                        Yıllık 1,3 milyar ton gıda kaybı ve tarımsal atık kütlesi <strong>2,6 trilyon dolar</strong> ekonomik zarara yol açmakta; depolama sahalarında metan gazı salınımını tetiklemektedir.
+                    </p>
+                </div>
+
+                <div class="glass-card">
+                    <div class="card-icon">♻️</div>
+                    <h3>Biyobozunur Aktif Bariyer Çözümü</h3>
+                    <p>
+                        Muz kabuğu, narenciye posası, buğday samanı ve pirinç kabuğundan elde edilen nanoselüloz lifleri; doğal koruyucu özlerle birleştirilerek gıdayı koruyan filme dönüştürülür.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="surec" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">5 Adımda Atıktan Ambalaja</span>
+                <h2>Nanoselüloz Ambalaj Teknolojisi Süreci</h2>
+                <p>
+                    Çevresel kriz analizinden yeşil ekstraksiyona ve endüstriyel ölçeklenmeye kadar tüm aşamalar (büyütmek için görsellere tıklayın).
+                </p>
+            </div>
+
+            <div class="infographic-wrapper">
+                <img src="assets/Nanoseluloz_Ambalaj_Teknolojisi_Sureci.png" alt="Tarımsal Atıktan Ambalaja Nanoselüloz Teknolojisi Süreci İnfografiği" data-lightbox>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="assets/gorsel_laboratuvar.png" alt="Yeşil Ekstraksiyon ve Film Dökümü" data-lightbox>
+                    <div class="gallery-caption">
+                        <h4>1. Yeşil Ekstraksiyon & Film Üretimi</h4>
+                        <p>NADES çözücüleri ve ultrasonik dalgalarla saflaştırılan selülozun şeffaf filme dönüşümü.</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gorsel_nanoyapi.jpg" alt="Çift Çapraz Bağlı Nanoselüloz 3B Ağ Yapısı" data-lightbox>
+                    <div class="gallery-caption">
+                        <h4>2. Çift Çapraz Bağlı 3B Nano-Ağ</h4>
+                        <p>Ca²⁺ iyonik köprüleri ve sitrik asit ester bağlarıyla örülmüş sıkı bariyer ağı.</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/Nanoseluloz_Ambalaj_Teknolojisi_Sureci.png" alt="5 Adımlı Süreç Diyagramı" data-lightbox>
+                    <div class="gallery-caption">
+                        <h4>3. Döngüsel Ekonomi & Mevzuat</h4>
+                        <p>EU 2025/351 ve EN 13432 uyumlu, toprakta 10-15 günde biyolojik olarak ayrışan sistem.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="video" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">Görsel & İşitsel Anlatım</span>
+                <h2>Proje Tanıtım ve Süreç Videosu</h2>
+                <p>Zaman damgalarına tıklayarak ilgili sahneye geçebilirsiniz.</p>
+            </div>
+            <div class="video-showcase">
+                <div class="video-frame">
+                    <video id="projectVideo" controls preload="metadata" poster="assets/gorsel_laboratuvar.png">
+                        <source src="assets/video.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div>
+                    <h3 style="margin-bottom: 1rem; font-size: 1.2rem; color: #064e3b;">Video Sahne Akışı</h3>
+                    <ul class="timeline-list">
+                        <li class="timeline-item" data-time="0">
+                            <span class="timeline-time">00:00 — Döngüsel Biyoekonomi</span>
+                            <p style="font-size:0.9rem; color:#334155;">Tarım atıklarının koruyucu biyofilmlere dönüşümü ve doğada bozunma döngüsü.</p>
+                        </li>
+                        <li class="timeline-item" data-time="10">
+                            <span class="timeline-time">00:10 — Yeşil Ekstraksiyon & Çapraz Bağlama</span>
+                            <p style="font-size:0.9rem; color:#334155;">NADES ve ultrasonik yöntemlerle saflaştırma; sitrik asit ve kalsiyum köprüleri.</p>
+                        </li>
+                        <li class="timeline-item" data-time="20">
+                            <span class="timeline-time">00:20 — Aktif Gıda Koruması</span>
+                            <p style="font-size:0.9rem; color:#334155;">Doğal timol ve soğan kabuğu ekstraktının antimikrobiyal etkisi.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="veriler" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">Deneysel Bulgular & Karakterizasyon</span>
+                <h2>Biyokütle Bileşimi ve Bariyer Performans Analizi</h2>
+            </div>
+
+            <div class="glass-card" style="margin-bottom: 2.5rem;">
+                <h3 id="bio-title" style="margin-bottom: 0.4rem;">Buğday Samanı Biyokütle Profili</h3>
+                <p id="bio-note" style="margin-bottom: 1.25rem; color: #047857; font-weight: 600;"></p>
+                <div class="biomass-selector">
+                    <button class="bio-btn active" data-bio="bugday">🌾 Buğday Samanı</button>
+                    <button class="bio-btn" data-bio="pirinc">🍚 Pirinç Kabuğu</button>
+                    <button class="bio-btn" data-bio="misir">🌽 Mısır Sapı/Koçanı</button>
+                    <button class="bio-btn" data-bio="muz">🍌 Muz Kabuğu</button>
+                    <button class="bio-btn" data-bio="kakao">🍫 Kakao Kabuğu</button>
+                    <button class="bio-btn" data-bio="pamuk">☁️ Pamuk Atığı</button>
+                </div>
+                <div class="progress-stack">
+                    <div id="seg-cell" class="prog-seg" style="width: 46%; background: #059669;"></div>
+                    <div id="seg-hemi" class="prog-seg" style="width: 27%; background: #f59e0b;"></div>
+                    <div id="seg-lig" class="prog-seg" style="width: 18%; background: #e11d48;"></div>
+                    <div id="seg-ash" class="prog-seg" style="width: 9%; background: #64748b;"></div>
+                </div>
+                <div class="legend-row">
+                    <span><i class="dot" style="background:#059669;"></i>Selüloz: <strong id="lbl-cell">%42</strong></span>
+                    <span><i class="dot" style="background:#f59e0b;"></i>Hemiselüloz: <strong id="lbl-hemi">%25</strong></span>
+                    <span><i class="dot" style="background:#e11d48;"></i>Lignin: <strong id="lbl-lig">%16</strong></span>
+                    <span><i class="dot" style="background:#64748b;"></i>Kül Oranı: <strong id="lbl-ash">%8</strong></span>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Ambalaj Malzemesi / Film Türü</th>
+                            <th>Çekme Dayanımı (MPa)</th>
+                            <th>Kopma Uzaması (%)</th>
+                            <th>OTR (cc/m²/gün·bar)</th>
+                            <th>Biyobozunma</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="highlight-row">
+                            <td>Çift Çapraz Bağlı CNF Filmi (CaCl₂ + Sitrik Asit)</td>
+                            <td>50 - 80</td>
+                            <td>4 - 10</td>
+                            <td style="color:#047857; font-weight:800;">0,10 ± 0,02</td>
+                            <td>10-15 Günde Tam Bozunur</td>
+                        </tr>
+                        <tr>
+                            <td>Buğday Samanı Selüloz Filmi + %30 Sorbitol</td>
+                            <td>25,6</td>
+                            <td>18,3</td>
+                            <td>Belirlenmedi</td>
+                            <td>15 Günde %85 Bozunma</td>
+                        </tr>
+                        <tr>
+                            <td>Düşük Yoğunluklu Polietilen (LDPE)</td>
+                            <td>10 - 30</td>
+                            <td>100 - 500</td>
+                            <td style="color:#e11d48; font-weight:700;">2000 - 8000</td>
+                            <td style="color:#e11d48;">Yüzyıllar</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="laboratuvar" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">Etkileşimli Deneyim Alanı</span>
+                <h2>Nanoselüloz Simülasyonu ve Bariyer Oyunu</h2>
+            </div>
+            <div class="interactive-tabs">
+                <button id="tabSimBtn" class="app-tab-btn active">🔬 1. Ar-Ge Laboratuvar Simülatörü</button>
+                <button id="tabGameBtn" class="app-tab-btn">🎮 2. NanoBariyer Etkileşimli Oyun</button>
+            </div>
+            <div class="iframe-shell">
+                <div class="iframe-toolbar">
+                    <span id="frameTitle">🔬 TÜBİTAK Ar-Ge Laboratuvar Simülatörü (simulasyon.html)</span>
+                    <a id="openNewTabLink" href="simulasyon.html" target="_blank" class="btn btn-secondary" style="padding: 0.45rem 0.95rem; font-size: 0.8rem;">↗ Tam Ekranda Aç</a>
+                </div>
+                <iframe id="interactiveFrame" src="simulasyon.html" class="app-iframe" title="Nanoselüloz Simülasyon ve Oyun Alanı"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section id="rapor" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">Akademik Dokümantasyon</span>
+                <h2>TÜBİTAK Proje Araştırma ve Geliştirme Raporu</h2>
+            </div>
+            <div class="accordion">
+                <div class="acc-item open">
+                    <button class="acc-header">
+                        <span>1. Yönetici Özeti ve Projenin Amacı</span>
+                        <span class="acc-icon">+</span>
+                    </button>
+                    <div class="acc-body">
+                        <p>
+                            Tarımsal ve evsel organik atıklardan CNC ve CNF ekstraksiyonu ile sürdürülebilir gıda ambalaj filmleri geliştirilmesini kapsar. Çift çapraz bağlı CNF filmlerinde OTR değeri <strong>0,10 ± 0,02 cc/m²/gün·bar</strong> seviyesine inmiştir.
+                        </p>
+                    </div>
+                </div>
+                <div class="acc-item">
+                    <button class="acc-header">
+                        <span>2. Mevzuat ve Endüstriyel Ölçeklenme</span>
+                        <span class="acc-icon">+</span>
+                    </button>
+                    <div class="acc-body">
+                        <p>
+                            EU Regulation (EC) No 1935/2004, Commission Regulation (EU) 2025/351 ve EN 13432 standartlarıyla uyumludur.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 2rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem;">
+                <a href="assets/rapor.docx" download class="btn btn-primary">📥 TÜBİTAK Proje Raporunu İndir (rapor.docx)</a>
+                <a href="assets/sorun.docx" download class="btn btn-secondary">📥 Problem Tanımı Belgesini İndir (sorun.docx)</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <strong style="color:#064e3b; font-size:1.05rem;">🍌 NanoBariyer Ar-Ge Projesi</strong>
+                <p style="margin-top:0.35rem;">Sebze-Meyve Atıklarından Elde Edilen Doğal Selülozik Film ile Gıda Ambalajlarında Nem ve Oksijen Bariyeri</p>
+            </div>
+            <div style="text-align: right;">
+                <p>TÜBİTAK Yeşil Dönüşüm & Döngüsel Biyoekonomi</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true">
+        <button id="lightboxClose" class="lightbox-close" aria-label="Kapat">✕</button>
+        <img id="lightboxImg" src="" alt="">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
